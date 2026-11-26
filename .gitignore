@@ -1,0 +1,14 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# macOS
+.DS_Store
+
+# local working files (references, raw photo, screenshots, old notes)
+idea images /
+idea images/
+Screenshot*.png
+my pic.jpeg
+Shreyas_M_Resume.pdf
+HERO-ASSETS.md
