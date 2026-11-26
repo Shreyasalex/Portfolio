@@ -9,7 +9,13 @@ export default defineConfig({
   preview: { port: 4173, allowedHosts: ['.trycloudflare.com'] },
   build: {
     rollupOptions: {
-      input: { main: resolve(import.meta.dirname, 'index.html'), work: resolve(import.meta.dirname, 'work.html') },
+      input: {
+        main: resolve(import.meta.dirname, 'index.html'),
+        work: resolve(import.meta.dirname, 'work.html'),
+        privacy: resolve(import.meta.dirname, 'privacy.html'),
+        cookies: resolve(import.meta.dirname, 'cookies.html'),
+        notfound: resolve(import.meta.dirname, '404.html'),
+      },
     },
   },
 });

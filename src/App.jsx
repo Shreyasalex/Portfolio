@@ -6,6 +6,7 @@ import { initSmooth, getLenis, reduced } from './lib/smooth.js';
 import World from './components/World.jsx';
 import Cursor from './components/Cursor.jsx';
 import DotField from './components/DotField.jsx';
+import CookieBanner from './components/CookieBanner.jsx';
 import Band from './components/Band.jsx';
 import Polish from './components/Polish.jsx';
 import Intro from './components/Intro.jsx';
@@ -83,6 +84,7 @@ export default function App() {
       <Footer />
       <div className="grain" aria-hidden="true" />
       <Cursor />
+      <CookieBanner />
     </>
   );
 }

@@ -1,35 +1,48 @@
 import { useId } from 'react';
+import gsap from 'gsap';
+import SIG from '../data/signature.json';
 
-// A handwritten signature that can be "written" by animating the stroke
-// of the mask path (.sig__pen) and the flourish (.sig__swoosh) from
-// strokeDashoffset 1 -> 0. Both paths use pathLength=1.
-// Replace the <text> with your real signature as an SVG <path> later:
-// keep the same mask and it will still write itself on.
+// Shreyas's real signature (public/me/signature.png), revealed through the
+// pen path traced from it (src/data/signature.json), so it writes itself on
+// stroke by stroke, in the order a hand would write it.
+// Each stroke is a mask path with pathLength=1: strokeDashoffset 1 -> 0 draws it.
 export default function Signature({ className = '', label = 'Shreyas M signature', color = 'currentColor' }) {
   const id = useId().replace(/:/g, '');
-  // zig-zag pen path sweeping left to right, wide enough to cover the letters
-  const sweeps = [];
-  for (let x = 30; x <= 880; x += 34) sweeps.push(`L ${x} ${sweeps.length % 2 ? 40 : 270}`);
-  const pen = `M 20 270 ${sweeps.join(' ')}`;
-
   return (
-    <svg className={`sig ${className}`} viewBox="0 0 900 300" role="img" aria-label={label}>
+    <svg className={`sig ${className}`} viewBox={`0 0 ${SIG.w} ${SIG.h}`} role="img" aria-label={label}>
       <defs>
-        <mask id={`m${id}`} maskUnits="userSpaceOnUse">
-          <path className="sig__pen" d={pen} pathLength="1" fill="none" stroke="#fff" strokeWidth="78" strokeLinecap="round" strokeLinejoin="round" />
+        {/* the ink itself */}
+        <mask id={`i${id}`} maskUnits="userSpaceOnUse" x="0" y="0" width={SIG.w} height={SIG.h} style={{ maskType: 'alpha' }}>
+          <image href="/me/signature.png" width={SIG.w} height={SIG.h} />
+        </mask>
+        {/* the pen: only what it has passed over is visible */}
+        <mask id={`p${id}`} maskUnits="userSpaceOnUse" x="0" y="0" width={SIG.w} height={SIG.h}>
+          {SIG.paths.map((p, k) => (
+            <path key={k} className="sig__s" d={p.d} data-len={p.len} pathLength="1" fill="none" stroke="#fff"
+              strokeWidth={SIG.pen} strokeLinecap="round" strokeLinejoin="round" />
+          ))}
         </mask>
       </defs>
-      <text
-        x="450" y="205" textAnchor="middle" mask={`url(#m${id})`}
-        fontFamily="'Mrs Saint Delafield', cursive" fontSize="230" fill={color}
-      >
-        Shreyas
-      </text>
-      <path
-        className="sig__swoosh" pathLength="1"
-        d="M 150 262 C 330 236, 560 280, 820 212"
-        fill="none" stroke={color} strokeWidth="5" strokeLinecap="round"
-      />
+      <g mask={`url(#p${id})`}>
+        <rect width={SIG.w} height={SIG.h} fill={color} mask={`url(#i${id})`} />
+      </g>
     </svg>
   );
+}
+
+// A timeline that writes one signature: each stroke takes time in proportion
+// to its length, with a tiny pause where the pen lifts.
+export function writeSignature(svg) {
+  const strokes = gsap.utils.toArray(svg.querySelectorAll('.sig__s'));
+  const tl = gsap.timeline();
+  strokes.forEach((s) => {
+    const len = +s.dataset.len;
+    tl.fromTo(s, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: Math.max(0.03, len / 1700), ease: 'power1.inOut', immediateRender: true }, '+=0.03');
+  });
+  return tl;
+}
+
+// Show it fully written (reduced motion, or anywhere it should just be there).
+export function showSignature(svg) {
+  gsap.set(svg.querySelectorAll('.sig__s'), { strokeDashoffset: 0 });
 }

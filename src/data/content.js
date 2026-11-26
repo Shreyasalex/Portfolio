@@ -7,6 +7,9 @@
 
 const pic = (seed, w, h) => `https://picsum.photos/seed/${seed}/${w}/${h}`;
 
+import { MEDIA } from './media.js';
+export { MEDIA };
+
 export const PROFILE = {
   name: 'Shreyas M',
   role: 'Graphic designer, video editor and web developer',
@@ -41,9 +44,9 @@ export const ARCHIVES = [
 // The four options under "What do you need?". Each card uses its own format.
 export const OFFERS = [
   { id: 'websites', label: 'Websites', note: 'Design and full-stack build', format: 'browser', img: pic('sm-offer-web', 1200, 760) },
-  { id: 'creatives', label: 'Creatives', note: 'Social posts, banners, logos', format: 'portrait', img: pic('sm-offer-creative', 800, 1000) },
-  { id: 'video', label: 'Reels', note: 'Short-form edits that hold attention', format: 'story', img: pic('sm-offer-video', 720, 1280) },
-  { id: 'video', label: 'AI Videos', note: 'Generated, directed and cut', format: 'wide', img: pic('sm-offer-ai', 1600, 900), key: 'ai' },
+  { id: 'creatives', label: 'Creatives', note: 'Social posts, banners, logos', format: 'portrait', img: MEDIA.statics[0].src },
+  { id: 'video', label: 'Reels', note: 'Short-form edits that hold attention', format: 'story', img: MEDIA.edits.find((e) => e.h > e.w).poster },
+  { id: 'video', label: 'AI Videos', note: 'Generated, directed and cut', format: 'wide', img: MEDIA.ai[0].poster, key: 'ai' },
 ];
 
 // Work experience, shown as ID cards that drop in on lanyards.
@@ -144,11 +147,11 @@ export const REELS = [
 export const REEL = {
   duration: 60,
   video: [
-    { name: 'OPSLAVVY reels', start: 0, len: 16, img: pic('sm-reel-1', 1280, 720) },
-    { name: 'AI short film', start: 16, len: 22, img: pic('sm-reel-2', 1280, 720) },
-    { name: 'Hnaya Skills', start: 38, len: 14, img: pic('sm-reel-3', 1280, 720) },
-    { name: 'AI product film', start: 52, len: 18, img: pic('sm-reel-4', 1280, 720) },
-    { name: 'Event promos', start: 70, len: 30, img: pic('sm-reel-5', 1280, 720) },
+    { name: 'T-Base Dussehra', start: 0, len: 18, img: MEDIA.edits.find((e) => e.title.includes('Dussehra')).poster },
+    { name: 'BTS Promo', start: 18, len: 20, img: MEDIA.edits.find((e) => e.title.includes('BTS')).poster },
+    { name: 'Toy Time Jackpot', start: 38, len: 16, img: MEDIA.edits.find((e) => e.title.includes('Jackpot')).poster },
+    { name: 'Innovotsava promo', start: 54, len: 22, img: MEDIA.ai[0].poster },
+    { name: 'Black Friday', start: 76, len: 24, img: MEDIA.edits.find((e) => e.title.includes('Black Friday Funk')).poster },
   ],
   titles: [
     { name: 'Title in', start: 2, len: 8 },
@@ -169,22 +172,18 @@ export const AI_FILMS = [
   { title: 'AI product film', note: 'Generated shots, cut to a voiceover', img: pic('sm-aifilm-2', 1600, 900) },
 ];
 
-// LOGOS: put files in /public/logos/ and set `logo`, e.g. logo: null.
-// While `logo` is null a styled monogram logo is shown instead.
+// Brand logos (public/logos). bg: 'white' puts the logo on a white tile
+// (dark or coloured artwork); 'bare' shows white artwork straight on the dark scene.
+// The first half sits on the left arc, the rest on the right.
 export const BRANDS = [
-  // left arc, top to bottom
-  { name: 'First Layer', logo: null },
-  { name: 'The Brummell', logo: null },
-  { name: 'Cool Colors', logo: null },
-  { name: 'T-BASE', logo: null },
-  { name: 'Red Flame', logo: null },
-  { name: 'Rhino Cult', logo: null },
-  // right arc, top to bottom
-  { name: 'Softrix', logo: null },
-  { name: 'Eduminatti', logo: null },
-  { name: 'Eesha Art Studio', logo: null },
-  { name: 'Toy Time India', logo: null },
-  { name: 'VENZO', logo: null },
+  { name: 'First Layer', logo: '/logos/first-layer.png', bg: 'white' },
+  { name: 'The Brummell', logo: '/logos/the-brummell.png', bg: 'white' },
+  { name: 'Cool Colors', logo: '/logos/cool-colors.png', bg: 'bare' },
+  { name: 'T-BASE', logo: '/logos/t-base.png', bg: 'white' },
+  { name: 'Red Flame', logo: '/logos/red-flame.png', bg: 'white' },
+  { name: 'Rhino Cult', logo: '/logos/rhino-cult.png', bg: 'bare' },
+  { name: 'Eesha Art Studio', logo: '/logos/eesha-art-studio.png', bg: 'white' },
+  { name: 'Toy Time India', logo: '/logos/toy-time-india.png', bg: 'white' },
 ];
 
 // Skills, grouped as on the résumé. Video tools added from the work shown here.
@@ -233,5 +232,4 @@ export const INTERESTS = [
   { name: 'Brand and visual design', img: pic('sm-int-design', 900, 700) },
 ];
 
-// PLACEHOLDER: add your birthday or remove it
-export const BIRTHDAY = 'Add your birthday';
+export const BIRTHDAY = '7 May 2005';

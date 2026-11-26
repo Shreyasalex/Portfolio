@@ -1,7 +1,7 @@
 import { useRef } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
-import Signature from './Signature.jsx';
+import Signature, { writeSignature, showSignature } from './Signature.jsx';
 import { world } from '../lib/world.js';
 import { PROFILE } from '../data/content.js';
 import { reduced, scrollToId } from '../lib/smooth.js';
@@ -31,7 +31,8 @@ export default function Hero({ ready }) {
 
   useGSAP(() => {
     world.morph = 0; world.opacity = 1;
-    if (reduced) return;
+    const sigs = root.current.querySelectorAll('.hw__sig .sig, .hw__psig .sig');
+    if (reduced) { sigs.forEach(showSignature); return; }
     const tl = gsap.timeline({
       defaults: { ease: 'power2.inOut' },
       scrollTrigger: {
@@ -41,9 +42,8 @@ export default function Hero({ ready }) {
     });
     // 1 -> 2: the signature is written over the name
     tl.to('.hw__foot, .hw__status', { autoAlpha: 0, y: -20, duration: 0.05 }, 0.01)
-      .fromTo('.hw__sig .sig__pen', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.15, ease: 'none' }, 0.04)
+      .add(writeSignature(sigs[0]).duration(0.17), 0.03)
       .to('.hw__char', { color: 'rgba(11,12,16,0)', duration: 0.1, ease: 'none' }, 0.06)
-      .fromTo('.hw__sig .sig__swoosh', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.04, ease: 'none' }, 0.18)
       .to('.hw__name, .hw__sig', { autoAlpha: 0, yPercent: -30, duration: 0.06, ease: 'power2.in' }, 0.24)
     // 3: who I am
       .fromTo('.hw__hi', { autoAlpha: 0, y: 50 }, { autoAlpha: 1, y: 0, duration: 0.05 }, 0.3)
@@ -53,8 +53,7 @@ export default function Hero({ ready }) {
       .fromTo('.hw__panel', { scaleY: 0 }, { scaleY: 1, duration: 0.06, ease: 'expo.out' }, 0.55)
       .fromTo('.hw__photo', { yPercent: 30, autoAlpha: 0 }, { yPercent: 0, autoAlpha: 1, duration: 0.08, ease: 'expo.out' }, 0.58)
       .fromTo('.hw__tag', { autoAlpha: 0, x: -20 }, { autoAlpha: 1, x: 0, duration: 0.04 }, 0.63)
-      .fromTo('.hw__psig .sig__pen', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.1, ease: 'none' }, 0.6)
-      .fromTo('.hw__psig .sig__swoosh', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.03, ease: 'none' }, 0.7)
+      .add(writeSignature(sigs[1]).duration(0.12), 0.6)
       .fromTo('.hw__plabel', { autoAlpha: 0, scale: 0.8 }, { autoAlpha: 1, scale: 1, duration: 0.03, stagger: 0.025 }, 0.62)
     // 5: the details, one line at a time
       .fromTo('.hw__fact', { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.04, stagger: 0.055 }, 0.66)
@@ -69,7 +68,7 @@ export default function Hero({ ready }) {
         <h1 className="hw__name" aria-label="Shreyas M, graphic designer, video editor and web developer">
           {'SHREYAS'.split('').map((c, i) => <span key={i} className="hw__mask"><span className="hw__char">{c}</span></span>)}
         </h1>
-        <div className="hw__sig" aria-hidden="true"><Signature /></div>
+        <div className="hw__sig" aria-hidden="true"><Signature color="#0b0c10" /></div>
         <div className="hw__foot">
           <p className="hw__intro">Graphic designer, video editor and web developer. Final-year CSE at MIT Mysore, designing for brands at OPSLAVVY.</p>
           <div className="hw__ctas0">

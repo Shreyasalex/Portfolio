@@ -5,11 +5,10 @@ import { BRANDS } from '../data/content.js';
 import { reduced } from '../lib/smooth.js';
 import { createBlast } from '../three/blast.js';
 
-const initials = (n) => n.replace(/^The /, '').replace(/[^A-Za-z ]/g, ' ').split(' ').filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
 
 // Positions along two arcs (percent of the stage), like the reference:
 // the outer pills bow in toward the orb at the top and bottom.
-const LEFT = 6;
+const LEFT = Math.ceil(BRANDS.length / 2);
 function slot(i) {
   const left = i < LEFT;
   const k = left ? i : i - LEFT;
@@ -17,17 +16,15 @@ function slot(i) {
   const t = n > 1 ? k / (n - 1) : 0.5;
   const bow = (2 * t - 1) ** 2;
   return {
-    x: left ? 13 + 9 * bow : 87 - 8 * bow,
-    y: (left ? 13 : 16) + t * (left ? 74 : 66),
+    x: left ? 14 + 8 * bow : 86 - 8 * bow,
+    y: 16 + t * 68,
   };
 }
 
 function Pill({ brand }) {
   return (
-    <span className="pill__in">
-      {brand.logo
-        ? <img className="pill__logo" src={brand.logo} alt={brand.name} loading="lazy" />
-        : <><span className="pill__mark" aria-hidden="true">{initials(brand.name)}</span><span className="pill__name">{brand.name}</span></>}
+    <span className={`pill__in pill__in--${brand.bg}`}>
+      <img className="pill__logo" src={brand.logo} alt={brand.name} loading="lazy" />
     </span>
   );
 }

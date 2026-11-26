@@ -59,7 +59,8 @@ export default function Personal() {
         </div>
         <div className="desk__item note note--bday" style={{ '--r': '7deg', '--x': '70%', '--y': '8%' }} data-cursor="Drag">
           <span className="note__label">Birthday</span>
-          <span className="note__big">{BIRTHDAY}</span>
+          <span className="note__big">{BIRTHDAY.replace(/\s\d{4}$/, '')}</span>
+          <span className="note__year">{BIRTHDAY.match(/\d{4}$/)?.[0]}</span>
         </div>
         {INTERESTS.map((it, k) => (
           <figure key={it.name} className="desk__item polaroid" data-cursor="Drag"

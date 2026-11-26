@@ -31,6 +31,7 @@ export function scrollToId(id) {
   const fn = targets.get(id);
   if (fn) {
     const y = fn();
+    if (y == null) return; // the target navigated away (e.g. to another page)
     if (lenis) lenis.scrollTo(y, { duration: 1.8 }); else window.scrollTo({ top: y, behavior: reduced ? 'auto' : 'smooth' });
     return;
   }
