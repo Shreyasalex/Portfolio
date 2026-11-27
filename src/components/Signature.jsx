@@ -32,12 +32,13 @@ export default function Signature({ className = '', label = 'Shreyas M signature
 
 // A timeline that writes one signature: each stroke takes time in proportion
 // to its length, with a tiny pause where the pen lifts.
-export function writeSignature(svg) {
+export function writeSignature(svg, { speed = 1500 } = {}) {
+  // one continuous pen: constant speed, strokes back to back, S through M, then the underlines
   const strokes = gsap.utils.toArray(svg.querySelectorAll('.sig__s'));
   const tl = gsap.timeline();
   strokes.forEach((s) => {
     const len = +s.dataset.len;
-    tl.fromTo(s, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: Math.max(0.03, len / 1700), ease: 'power1.inOut', immediateRender: true }, '+=0.03');
+    tl.fromTo(s, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: Math.max(0.025, len / speed), ease: 'none', immediateRender: true });
   });
   return tl;
 }

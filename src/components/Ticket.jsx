@@ -87,10 +87,10 @@ export default function Ticket() {
               <div className="span-2"><dt>Email</dt>
                 <dd><a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a> <button type="button" className="ticket__copy" onClick={copy}>Copy</button></dd>
               </div>
-              <div><dt>Phone / WhatsApp</dt><dd><a href={PROFILE.whatsapp} target="_blank" rel="noopener">{PROFILE.phone}</a></dd></div>
+              <div><dt>Phone</dt><dd><a href={`tel:${PROFILE.phone.replace(/\s/g, '')}`}>{PROFILE.phone}</a></dd></div>
             </dl>
             <ul className="ticket__socials">
-              {SOCIALS.filter((s) => s.label !== 'WhatsApp').map((s) => (
+              {SOCIALS.map((s) => (
                 <li key={s.label}><a href={s.href} target="_blank" rel="noopener">{s.label}</a></li>
               ))}
             </ul>

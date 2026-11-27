@@ -29,10 +29,8 @@ export const PROFILE = {
 export const SOCIALS = [
   { label: 'LinkedIn', handle: 'in/shreyas-m', href: 'https://linkedin.com/in/shreyas-m' },
   { label: 'GitHub', handle: 'Shreyasalex', href: 'https://github.com/Shreyasalex' },
-  { label: 'Instagram', handle: 'PLACEHOLDER', href: '#' },
-  { label: 'Behance', handle: 'PLACEHOLDER', href: '#' },
-  { label: 'X (Twitter)', handle: 'PLACEHOLDER', href: '#' },
-  { label: 'WhatsApp', handle: PROFILE.phone, href: PROFILE.whatsapp },
+  { label: 'Instagram', handle: 'Link coming soon', href: '#' }, // PLACEHOLDER: send the Instagram link
+  { label: 'Behance', handle: 'Link coming soon', href: '#' }, // PLACEHOLDER: send the Behance link
 ];
 
 // Full archives (from the résumé)
@@ -197,10 +195,10 @@ export const CERTIFICATIONS = [
   { title: 'AWS Cloud Essentials', by: 'IBM / Coursera', mono: 'AWS' },
 ];
 
-// Honours: certificate images go in /public/awards when ready (set `img`).
+// Honours: awards (no certificates).
 export const HONOURS = [
-  { title: 'One-year completion award', role: 'Successful coordinator', org: 'Stack Forge Coding Club, MIT Mysore', year: '2025', img: null },
-  { title: 'Auto Expo', role: 'Successfully managed the event', org: 'Maharaja Institute of Technology, Mysore', year: '2026', img: null },
+  { title: 'One-year completion award', role: 'Successful coordinator', org: 'Stack Forge Coding Club, MIT Mysore', year: '2026', img: null },
+  { title: 'Auto Expo', role: 'Successfully managed the event', org: 'Maharaja Institute of Technology, Mysore', year: '2025', img: null },
   { title: 'Coordinator term completed', role: 'Successfully completed my term as coordinator', org: 'Stack Forge Coding Club, MIT Mysore', year: '2026', img: null },
 ];
 

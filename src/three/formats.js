@@ -40,6 +40,7 @@ export function createFormatWorld(canvas, { reduced = false } = {}) {
   scene.fog = new THREE.Fog(INK.clone(), 10, 34);
   const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 120);
 
+  const PHOTOS = 25;
   const small = window.innerWidth < 768;
   const COUNT = small ? 26 : 46;
   const loader = new THREE.TextureLoader();
@@ -58,8 +59,12 @@ export function createFormatWorld(canvas, { reduced = false } = {}) {
     const obj = new THREE.Group();
     if (!empty) {
       const mat = new THREE.MeshBasicMaterial({ color: new THREE.Color('#e8eaee'), side: THREE.DoubleSide });
-      loader.load(`https://picsum.photos/seed/smw-${fmt.seed}-${i}/${Math.round(w * 150)}/${Math.round(h * 150)}`, (tex) => {
+      // Shreyas's own photographs (public/photos), cropped to fill each frame like CSS cover
+      loader.load(`/photos/p${String((i % PHOTOS) + 1).padStart(2, '0')}.webp`, (tex) => {
         tex.colorSpace = THREE.SRGBColorSpace;
+        const ia = tex.image.width / tex.image.height, fa = w / h;
+        if (ia > fa) { tex.repeat.set(fa / ia, 1); tex.offset.set((1 - fa / ia) / 2, 0); }
+        else { tex.repeat.set(1, ia / fa); tex.offset.set(0, (1 - ia / fa) / 2); }
         mat.map = tex; mat.color.set('#ffffff'); mat.needsUpdate = true;
       });
       obj.add(new THREE.Mesh(geo, mat));

@@ -44,7 +44,7 @@ export default function Footer() {
     gsap.from('.footer__name span', { yPercent: 100, stagger: 0.04, duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: '.footer__name', start: 'top 95%' } });
     // once you reach the footer the signature keeps writing itself: write, hold, fade, again
     const loops = [...sigs].map((svg) => gsap.timeline({ paused: true, repeat: -1, repeatDelay: 0.4 })
-      .add(writeSignature(svg))
+      .add(writeSignature(svg, { speed: 1150 }))
       .to(svg, { autoAlpha: 0, duration: 0.6, ease: 'power2.in' }, '+=2.4')
       .set(svg.querySelectorAll('.sig__s'), { strokeDashoffset: 1 })
       .set(svg, { autoAlpha: 1 }));
@@ -101,10 +101,10 @@ export default function Footer() {
         <a className="fs__mail" href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a>
         <div className="fs__actions">
           <a className="btn btn--accent" href={PROFILE.resume} download>Download Résumé</a>
-          <a className="btn btn--ghost" href={PROFILE.whatsapp} target="_blank" rel="noopener">WhatsApp</a>
+          <a className="btn btn--ghost" href={`tel:${PROFILE.phone.replace(/\s/g, '')}`}>Call</a>
         </div>
         <ul className="fs__socials">
-          {SOCIALS.filter((s) => s.label !== 'WhatsApp').map((s) => (
+          {SOCIALS.map((s) => (
             <li key={s.label}><a href={s.href} target="_blank" rel="noopener">{s.label}</a></li>
           ))}
         </ul>

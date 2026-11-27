@@ -69,7 +69,7 @@ export default function Awards() {
                 <p className="honour__role">{h.role}</p>
                 <p className="honour__org">{h.org}</p>
               </div>
-              {h.img ? <img className="honour__img" src={h.img} alt={`${h.title} certificate`} loading="lazy" /> : <span className="honour__soon">Certificate coming soon</span>}
+              {h.img && <img className="honour__img" src={h.img} alt={`${h.title} award`} loading="lazy" />}
             </li>
           ))}
         </ul>

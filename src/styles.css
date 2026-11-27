@@ -1466,3 +1466,8 @@ video.lbox__media { background: #000; }
   .certs { height: auto !important; display: grid; gap: .8rem; padding: 0; }
   .cert { position: relative !important; inset: auto !important; left: auto !important; top: auto !important; width: 100% !important; max-width: none !important; margin: 0 !important; transform: none !important; translate: none !important; rotate: 0deg !important; }
 }
+
+/* résumé: the real PDF page as an image */
+.paper--img { display: block; padding: 0 !important; overflow: hidden; background: #fff; aspect-ratio: 1836 / 2376; text-decoration: none; cursor: pointer; }
+.paper--img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.paper--img:hover { box-shadow: 0 0 0 2px var(--accent), 0 40px 70px -35px rgba(46,54,255,.45); }
