@@ -1,0 +1,631 @@
+- generic [ref=f3e2]:
+  - link "Skip to content" [ref=f3e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [aria-hidden] [ref=f3e4]:
+    - generic [ref=f3e5]: 1:1
+    - generic [ref=f3e7]: Instagram post
+  - main [ref=f3e9]:
+    - region "Introduction" [ref=f3e10]:
+      - generic [ref=f3e12]:
+        - heading "Shreyas M, graphic designer, video editor and web developer" [level=1] [ref=f3e13]:
+          - generic [ref=f3e14]: S
+          - generic [ref=f3e16]: H
+          - generic [ref=f3e18]: R
+          - generic [ref=f3e20]: E
+          - generic [ref=f3e22]: "Y"
+          - generic [ref=f3e24]: A
+          - generic [ref=f3e26]: S
+        - generic [ref=f3e28]:
+          - paragraph [ref=f3e29]: Graphic designer, video editor and web developer. Final-year CSE at MIT Mysore, designing for brands at OPSLAVVY.
+          - generic [ref=f3e30]:
+            - link "See the work" [ref=f3e31] [cursor=pointer]:
+              - /url: "#work"
+            - link "Get in touch" [ref=f3e32] [cursor=pointer]:
+              - /url: "#contact"
+        - paragraph [ref=f3e33]: Open to full-time roles and freelance work
+        - generic [aria-hidden]:
+          - paragraph
+        - generic:
+          - figure "Shreyas M Bengaluru, India"
+    - heading "What do you need?" [level=2] [ref=f3e36]
+    - generic [ref=f3e38]:
+      - generic:
+        - heading "Where I've worked" [level=2]
+        - paragraph: Grab a card and swing it.
+      - list [ref=f3e39]:
+        - listitem [ref=f3e40]:
+          - generic [ref=f3e42]: SHREYAS M · SHREYAS M · SHREYAS M · SHREYAS M ·
+          - article [ref=f3e44]:
+            - generic [ref=f3e47]:
+              - img "OPSLAVVY logo"
+            - generic [ref=f3e48]: OPSLAVVY
+            - strong [ref=f3e49]: Shreyas M
+            - generic [ref=f3e50]: Graphic Designer
+            - paragraph [ref=f3e51]: Social handles, festive campaigns, reels and store banners for multiple B2C brands.
+            - generic [ref=f3e52]:
+              - generic [ref=f3e53]: shreyasalex2426@gmail.com
+              - generic [ref=f3e54]: 2026 to now
+        - listitem [ref=f3e55]:
+          - generic [ref=f3e57]: SHREYAS M · SHREYAS M · SHREYAS M · SHREYAS M ·
+          - article [ref=f3e59]:
+            - generic [ref=f3e62]:
+              - img "Hnaya Skills logo"
+            - generic [ref=f3e63]: Hnaya Skills
+            - strong [ref=f3e64]: Shreyas M
+            - generic [ref=f3e65]: Content Creator Expert
+            - paragraph [ref=f3e66]: Educational and marketing content, visual assets and campaigns for digital platforms.
+            - generic [ref=f3e67]:
+              - generic [ref=f3e68]: shreyasalex2426@gmail.com
+              - generic [ref=f3e69]: Feb to Jun 2026
+        - listitem [ref=f3e70]:
+          - generic [ref=f3e72]: SHREYAS M · SHREYAS M · SHREYAS M · SHREYAS M ·
+          - article [ref=f3e74]:
+            - generic [ref=f3e77]:
+              - img "Stack Forge, MIT Mysore logo"
+            - generic [ref=f3e78]: Stack Forge, MIT Mysore
+            - strong [ref=f3e79]: Shreyas M
+            - generic [ref=f3e80]: Lead Editor in Chief and Technical Head
+            - paragraph [ref=f3e81]: "Led creative and technical work for the coding club: websites, branding and flagship events."
+            - generic [ref=f3e82]:
+              - generic [ref=f3e83]: shreyasalex2426@gmail.com
+              - generic [ref=f3e84]: 2024 to 2026
+        - listitem [ref=f3e85]:
+          - generic [ref=f3e87]: SHREYAS M · SHREYAS M · SHREYAS M · SHREYAS M ·
+          - article [ref=f3e89]:
+            - generic [ref=f3e92]: SM
+            - generic [ref=f3e93]: Independent
+            - strong [ref=f3e94]: Shreyas M
+            - generic [ref=f3e95]: Freelance designer and developer
+            - paragraph [ref=f3e96]: Creatives, banners, logos and Shopify work for ten brands across fashion, D2C and collectibles.
+            - generic [ref=f3e97]:
+              - generic [ref=f3e98]: shreyasalex2426@gmail.com
+              - generic [ref=f3e99]: Now
+      - list [ref=f3e100]:
+        - listitem [ref=f3e101]: Graphic Designer, OPSLAVVY, 2026 to now. Social handles, festive campaigns, reels and store banners for multiple B2C brands.
+        - listitem [ref=f3e102]: Content Creator Expert, Hnaya Skills, Feb to Jun 2026. Educational and marketing content, visual assets and campaigns for digital platforms.
+        - listitem [ref=f3e103]: "Lead Editor in Chief and Technical Head, Stack Forge, MIT Mysore, 2024 to 2026. Led creative and technical work for the coding club: websites, branding and flagship events."
+        - listitem [ref=f3e104]: Freelance designer and developer, Independent, Now. Creatives, banners, logos and Shopify work for ten brands across fashion, D2C and collectibles.
+    - generic [ref=f3e105]:
+      - generic [ref=f3e106]:
+        - heading "Best work" [level=2] [ref=f3e107]:
+          - generic [ref=f3e108]:
+            - generic [ref=f3e109]: B
+            - generic [ref=f3e111]: E
+            - generic [ref=f3e113]: S
+            - generic [ref=f3e115]: T
+          - generic [ref=f3e117]:
+            - generic [ref=f3e118]: W
+            - generic [ref=f3e120]: O
+            - generic [ref=f3e122]: R
+            - generic [ref=f3e124]: K
+        - tablist "Filter work" [ref=f3e126]:
+          - tab [selected] [ref=f3e127] [cursor=pointer]:
+            - text: All
+            - superscript [ref=f3e128]: "14"
+          - tab [ref=f3e129] [cursor=pointer]:
+            - text: Creatives
+            - superscript [ref=f3e130]: "10"
+          - tab [ref=f3e131] [cursor=pointer]:
+            - text: Reels
+            - superscript [ref=f3e132]: "4"
+      - paragraph [ref=f3e133]: Every piece is shown in the shape it shipped. Reels play as you scroll; tap any piece to see it full size, with sound.
+      - list [ref=f3e134]:
+        - listitem [ref=f3e135]:
+          - button "Open Cafe Therapy Wax Candle" [ref=f3e136] [cursor=pointer]:
+            - img "Cafe Therapy Wax Candle" [ref=f3e137]
+          - generic [ref=f3e138]:
+            - heading "Cafe Therapy Wax Candle" [level=4] [ref=f3e139]
+            - generic [ref=f3e140]: Static
+        - listitem [ref=f3e141]:
+          - button "Open Freshwater Pearl" [ref=f3e142] [cursor=pointer]:
+            - img "Freshwater Pearl" [ref=f3e143]
+          - generic [ref=f3e144]:
+            - heading "Freshwater Pearl" [level=4] [ref=f3e145]
+            - generic [ref=f3e146]: Static
+        - listitem [ref=f3e147]:
+          - button "Open Black Friday Reel II" [ref=f3e148] [cursor=pointer]
+          - generic [ref=f3e153]:
+            - heading "Black Friday Reel II" [level=4] [ref=f3e154]
+            - generic [ref=f3e155]: Reel · 0:24
+        - listitem [ref=f3e156]:
+          - button "Open Olive Grey Stretch Trousers" [ref=f3e157] [cursor=pointer]:
+            - img "Olive Grey Stretch Trousers" [ref=f3e158]
+          - generic [ref=f3e159]:
+            - heading "Olive Grey Stretch Trousers" [level=4] [ref=f3e160]
+            - generic [ref=f3e161]: Static
+        - listitem [ref=f3e162]:
+          - button "Open Skeletons Design" [ref=f3e163] [cursor=pointer]:
+            - img "Skeletons Design" [ref=f3e164]
+          - generic [ref=f3e165]:
+            - heading "Skeletons Design" [level=4] [ref=f3e166]
+            - generic [ref=f3e167]: Static
+        - listitem [ref=f3e168]:
+          - button "Open T-Base Reel" [ref=f3e169] [cursor=pointer]
+          - generic [ref=f3e174]:
+            - heading "T-Base Reel" [level=4] [ref=f3e175]
+            - generic [ref=f3e176]: Reel · 0:07
+        - listitem [ref=f3e177]:
+          - button "Open T-Base Regular Fit Cotton Shirt" [ref=f3e178] [cursor=pointer]:
+            - img "T-Base Regular Fit Cotton Shirt" [ref=f3e179]
+          - generic [ref=f3e180]:
+            - heading "T-Base Regular Fit Cotton Shirt" [level=4] [ref=f3e181]
+            - generic [ref=f3e182]: Static
+        - listitem [ref=f3e183]:
+          - button "Open Unisex Hoodie Lookbook" [ref=f3e184] [cursor=pointer]:
+            - img "Unisex Hoodie Lookbook" [ref=f3e185]
+          - generic [ref=f3e186]:
+            - heading "Unisex Hoodie Lookbook" [level=4] [ref=f3e187]
+            - generic [ref=f3e188]: Static
+        - listitem [ref=f3e189]:
+          - button "Open T-Base Dussehra Reel" [ref=f3e190] [cursor=pointer]
+          - generic [ref=f3e195]:
+            - heading "T-Base Dussehra Reel" [level=4] [ref=f3e196]
+            - generic [ref=f3e197]: Reel · 0:21
+        - listitem [ref=f3e198]:
+          - button "Open Unisex T-Shirt, Coffee" [ref=f3e199] [cursor=pointer]:
+            - img "Unisex T-Shirt, Coffee" [ref=f3e200]
+          - generic [ref=f3e201]:
+            - heading "Unisex T-Shirt, Coffee" [level=4] [ref=f3e202]
+            - generic [ref=f3e203]: Static
+        - listitem [ref=f3e204]:
+          - button "Open Varsity Jacket" [ref=f3e205] [cursor=pointer]:
+            - img "Varsity Jacket" [ref=f3e206]
+          - generic [ref=f3e207]:
+            - heading "Varsity Jacket" [level=4] [ref=f3e208]
+            - generic [ref=f3e209]: Static
+        - listitem [ref=f3e210]:
+          - button "Open Trouser Reel" [ref=f3e211] [cursor=pointer]
+          - generic [ref=f3e216]:
+            - heading "Trouser Reel" [level=4] [ref=f3e217]
+            - generic [ref=f3e218]: Reel · 0:14
+        - listitem [ref=f3e219]:
+          - button "Open Women Fuck Fear T-Shirt" [ref=f3e220] [cursor=pointer]:
+            - img "Women Fuck Fear T-Shirt" [ref=f3e221]
+          - generic [ref=f3e222]:
+            - heading "Women Fuck Fear T-Shirt" [level=4] [ref=f3e223]
+            - generic [ref=f3e224]: Static
+        - listitem [ref=f3e225]:
+          - button "Open Women's Electric Eco" [ref=f3e226] [cursor=pointer]:
+            - img "Women's Electric Eco" [ref=f3e227]
+          - generic [ref=f3e228]:
+            - heading "Women's Electric Eco" [level=4] [ref=f3e229]
+            - generic [ref=f3e230]: Static
+      - link "Want to see everything? All work Carousels, statics, video edits, AI films and websites, all on one page" [ref=f3e231] [cursor=pointer]:
+        - /url: /work.html
+        - generic [ref=f3e232]: Want to see everything?
+        - generic [ref=f3e233]: All work
+        - generic [ref=f3e234]: Carousels, statics, video edits, AI films and websites, all on one page
+      - generic [ref=f3e235]:
+        - paragraph [ref=f3e236]: "Raw archives:"
+        - link "Posters and designs" [ref=f3e237] [cursor=pointer]:
+          - /url: https://drive.google.com/drive/folders/1LwAgOtmbOL-0cLdxsuFQ9_4WCAddH8UQ?usp=sharing
+        - link "Video generation and edits" [ref=f3e238] [cursor=pointer]:
+          - /url: https://drive.google.com/drive/folders/1ttwsMDQ_O6ayMpTjGhzXCx29KBb_PR1j?usp=sharing
+    - region "Graphic design, video editing, web development, AI video, branding, motion" [ref=f3e239]:
+      - generic [ref=f3e241]:
+        - generic [ref=f3e242]:
+          - generic [ref=f3e243]:
+            - text: Graphic design
+            - generic [aria-hidden] [ref=f3e244]: ✦
+          - generic [ref=f3e245]:
+            - text: Video editing
+            - generic [aria-hidden] [ref=f3e246]: ✦
+          - generic [ref=f3e247]:
+            - text: Web development
+            - generic [aria-hidden] [ref=f3e248]: ✦
+          - generic [ref=f3e249]:
+            - text: AI video
+            - generic [aria-hidden] [ref=f3e250]: ✦
+          - generic [ref=f3e251]:
+            - text: Branding
+            - generic [aria-hidden] [ref=f3e252]: ✦
+          - generic [ref=f3e253]:
+            - text: Motion
+            - generic [aria-hidden] [ref=f3e254]: ✦
+        - generic [ref=f3e255]:
+          - generic [ref=f3e256]:
+            - text: Graphic design
+            - generic [aria-hidden] [ref=f3e257]: ✦
+          - generic [ref=f3e258]:
+            - text: Video editing
+            - generic [aria-hidden] [ref=f3e259]: ✦
+          - generic [ref=f3e260]:
+            - text: Web development
+            - generic [aria-hidden] [ref=f3e261]: ✦
+          - generic [ref=f3e262]:
+            - text: AI video
+            - generic [aria-hidden] [ref=f3e263]: ✦
+          - generic [ref=f3e264]:
+            - text: Branding
+            - generic [aria-hidden] [ref=f3e265]: ✦
+          - generic [ref=f3e266]:
+            - text: Motion
+            - generic [aria-hidden] [ref=f3e267]: ✦
+      - generic [ref=f3e269]:
+        - generic [ref=f3e270]:
+          - generic [ref=f3e271]:
+            - text: Graphic design
+            - generic [aria-hidden] [ref=f3e272]: ✦
+          - generic [ref=f3e273]:
+            - text: Video editing
+            - generic [aria-hidden] [ref=f3e274]: ✦
+          - generic [ref=f3e275]:
+            - text: Web development
+            - generic [aria-hidden] [ref=f3e276]: ✦
+          - generic [ref=f3e277]:
+            - text: AI video
+            - generic [aria-hidden] [ref=f3e278]: ✦
+          - generic [ref=f3e279]:
+            - text: Branding
+            - generic [aria-hidden] [ref=f3e280]: ✦
+          - generic [ref=f3e281]:
+            - text: Motion
+            - generic [aria-hidden] [ref=f3e282]: ✦
+        - generic [ref=f3e283]:
+          - generic [ref=f3e284]:
+            - text: Graphic design
+            - generic [aria-hidden] [ref=f3e285]: ✦
+          - generic [ref=f3e286]:
+            - text: Video editing
+            - generic [aria-hidden] [ref=f3e287]: ✦
+          - generic [ref=f3e288]:
+            - text: Web development
+            - generic [aria-hidden] [ref=f3e289]: ✦
+          - generic [ref=f3e290]:
+            - text: AI video
+            - generic [aria-hidden] [ref=f3e291]: ✦
+          - generic [ref=f3e292]:
+            - text: Branding
+            - generic [aria-hidden] [ref=f3e293]: ✦
+          - generic [ref=f3e294]:
+            - text: Motion
+            - generic [aria-hidden] [ref=f3e295]: ✦
+    - generic [ref=f3e298]:
+      - generic [ref=f3e299]:
+        - generic [ref=f3e300]:
+          - paragraph [ref=f3e301]: Video edits
+          - heading "The edit room" [level=2] [ref=f3e302]
+          - paragraph [ref=f3e303]: "Reels, promos and AI films I've cut for T-Base, Toy Time, First Layer and more. Scroll to move the playhead: the monitor plays whatever is under it."
+        - figure "T-BASE T-Base Dussehra Reel 00:00:00:00" [ref=f3e304]:
+          - generic "Clip under the playhead" [ref=f3e306]
+          - generic [aria-hidden] [ref=f3e307]: PROGRAM
+          - generic [ref=f3e309]:
+            - generic [ref=f3e310]:
+              - generic [ref=f3e311]: T-BASE
+              - generic [ref=f3e312]: T-Base Dussehra Reel
+            - generic [ref=f3e313]: 00:00:00:00
+      - generic "Edit timeline" [ref=f3e314]:
+        - generic [aria-hidden] [ref=f3e315]:
+          - generic [ref=f3e316]: Sequence 01 · 7 clips
+          - generic [ref=f3e317]: 00:02:19:22
+        - generic [aria-hidden] [ref=f3e318]:
+          - generic [ref=f3e319]: 00:00
+          - generic [ref=f3e320]: 00:40
+          - generic [ref=f3e321]: 01:20
+        - generic [ref=f3e322]:
+          - generic [ref=f3e323]: V2
+          - generic [ref=f3e333]: V1
+          - generic [ref=f3e343]: A1
+          - generic [ref=f3e348]: A2
+    - list [ref=f3e362]
+    - generic [ref=f3e363]:
+      - generic [ref=f3e364]:
+        - heading "Skills" [level=2] [ref=f3e365]
+        - paragraph [ref=f3e366]: Design, video and full-stack web, with AI tools across all three.
+      - list [ref=f3e367]
+    - generic [ref=f3e370]:
+      - generic [ref=f3e371]:
+        - heading "Journey" [level=2] [ref=f3e372]
+        - generic "2023" [ref=f3e373]:
+          - generic [ref=f3e375]:
+            - generic [ref=f3e376]: "0"
+            - generic [ref=f3e377]: "1"
+            - generic [ref=f3e378]: "2"
+            - generic [ref=f3e379]: "3"
+            - generic [ref=f3e380]: "4"
+            - generic [ref=f3e381]: "5"
+            - generic [ref=f3e382]: "6"
+            - generic [ref=f3e383]: "7"
+            - generic [ref=f3e384]: "8"
+            - generic [ref=f3e385]: "9"
+          - generic [ref=f3e387]:
+            - generic [ref=f3e388]: "0"
+            - generic [ref=f3e389]: "1"
+            - generic [ref=f3e390]: "2"
+            - generic [ref=f3e391]: "3"
+            - generic [ref=f3e392]: "4"
+            - generic [ref=f3e393]: "5"
+            - generic [ref=f3e394]: "6"
+            - generic [ref=f3e395]: "7"
+            - generic [ref=f3e396]: "8"
+            - generic [ref=f3e397]: "9"
+          - generic [ref=f3e399]:
+            - generic [ref=f3e400]: "0"
+            - generic [ref=f3e401]: "1"
+            - generic [ref=f3e402]: "2"
+            - generic [ref=f3e403]: "3"
+            - generic [ref=f3e404]: "4"
+            - generic [ref=f3e405]: "5"
+            - generic [ref=f3e406]: "6"
+            - generic [ref=f3e407]: "7"
+            - generic [ref=f3e408]: "8"
+            - generic [ref=f3e409]: "9"
+          - generic [ref=f3e411]:
+            - generic [ref=f3e412]: "0"
+            - generic [ref=f3e413]: "1"
+            - generic [ref=f3e414]: "2"
+            - generic [ref=f3e415]: "3"
+            - generic [ref=f3e416]: "4"
+            - generic [ref=f3e417]: "5"
+            - generic [ref=f3e418]: "6"
+            - generic [ref=f3e419]: "7"
+            - generic [ref=f3e420]: "8"
+            - generic [ref=f3e421]: "9"
+      - list [ref=f3e422]:
+        - listitem [ref=f3e424]:
+          - text: "2023"
+          - heading "Started B.E. CSE at MIT Mysore" [level=3] [ref=f3e425]
+          - paragraph [ref=f3e426]: Computer Science and Engineering at Maharaja Institute of Technology, Mysore. CGPA 7.78.
+        - listitem [ref=f3e427]:
+          - text: "2024"
+          - heading "Stack Forge Coding Club" [level=3] [ref=f3e428]
+        - listitem [ref=f3e429]:
+          - text: "2025"
+          - heading "Building for real clients" [level=3] [ref=f3e430]
+        - listitem [ref=f3e431]:
+          - text: "2026"
+          - heading "OPSLAVVY, Hnaya Skills, Innovotsava" [level=3] [ref=f3e432]
+        - listitem [ref=f3e433]:
+          - text: "2027"
+          - heading "Graduating, open to roles" [level=3] [ref=f3e434]
+    - generic [ref=f3e435]:
+      - heading "Awards and certifications" [level=2] [ref=f3e436]
+      - generic "Certifications" [ref=f3e439]:
+        - article [ref=f3e440]:
+          - generic [ref=f3e441]: Certificate of completion
+          - heading "Artificial Intelligence Fundamentals" [level=3] [ref=f3e442]
+          - paragraph [ref=f3e443]:
+            - text: Awarded to
+            - strong [ref=f3e444]: Shreyas M
+          - generic [ref=f3e445]:
+            - generic [ref=f3e446]: IBM SkillsBuild
+            - generic [aria-hidden] [ref=f3e447]: IBM
+        - article [ref=f3e448]:
+          - generic [ref=f3e449]: Certificate of completion
+          - heading "Developing Front-End Apps with React" [level=3] [ref=f3e450]
+          - paragraph [ref=f3e451]:
+            - text: Awarded to
+            - strong [ref=f3e452]: Shreyas M
+          - generic [ref=f3e453]:
+            - generic [ref=f3e454]: IBM / Coursera
+            - generic [aria-hidden] [ref=f3e455]: IBM
+        - article [ref=f3e456]:
+          - generic [ref=f3e457]: Certificate of completion
+          - heading "AWS Cloud Essentials" [level=3] [ref=f3e458]
+          - paragraph [ref=f3e459]:
+            - text: Awarded to
+            - strong [ref=f3e460]: Shreyas M
+          - generic [ref=f3e461]:
+            - generic [ref=f3e462]: IBM / Coursera
+            - generic [aria-hidden] [ref=f3e463]: AWS
+      - generic [ref=f3e464]:
+        - heading "Honours" [level=3] [ref=f3e465]
+        - list [ref=f3e466]
+    - generic [ref=f3e467]:
+      - article "Résumé preview" [ref=f3e468]:
+        - generic [ref=f3e469]:
+          - heading "Shreyas M" [level=3] [ref=f3e470]
+          - paragraph [ref=f3e471]: Graphic Designer, Video Editor, Web Developer
+          - paragraph [ref=f3e472]: shreyasalex2426@gmail.com | +91 78929 04339 | Bengaluru, India
+        - heading "Experience" [level=4] [ref=f3e473]
+        - list [ref=f3e474]:
+          - listitem [ref=f3e475]:
+            - generic [ref=f3e476]:
+              - strong [ref=f3e477]: Graphic Designer
+              - text: ", OPSLAVVY"
+            - generic [ref=f3e478]: 2026 to now
+          - listitem [ref=f3e479]:
+            - generic [ref=f3e480]:
+              - strong [ref=f3e481]: Content Creator Expert
+              - text: ", Hnaya Skills"
+            - generic [ref=f3e482]: Feb to Jun 2026
+          - listitem [ref=f3e483]:
+            - generic [ref=f3e484]:
+              - strong [ref=f3e485]: Lead Editor in Chief and Technical Head
+              - text: ", Stack Forge, MIT Mysore"
+            - generic [ref=f3e486]: 2024 to 2026
+          - listitem [ref=f3e487]:
+            - generic [ref=f3e488]:
+              - strong [ref=f3e489]: Freelance designer and developer
+              - text: ", Independent"
+            - generic [ref=f3e490]: Now
+        - heading "Selected work" [level=4] [ref=f3e491]
+        - list [ref=f3e492]:
+          - listitem [ref=f3e493]:
+            - strong [ref=f3e495]: Eesha Art Studio
+            - generic [ref=f3e496]: Full-stack website
+          - listitem [ref=f3e497]:
+            - strong [ref=f3e499]: Innovotsava 2026
+            - generic [ref=f3e500]: Design and development lead
+        - heading "Skills" [level=4] [ref=f3e501]
+        - paragraph [ref=f3e502]:
+          - strong [ref=f3e503]: "Frontend:"
+          - text: "[object Object], [object Object], [object Object], [object Object]"
+        - paragraph [ref=f3e504]:
+          - strong [ref=f3e505]: "Backend:"
+          - text: "[object Object], [object Object]"
+        - paragraph [ref=f3e506]:
+          - strong [ref=f3e507]: "Database:"
+          - text: "[object Object], [object Object]"
+        - paragraph [ref=f3e508]:
+          - strong [ref=f3e509]: "UI / UX:"
+          - text: "[object Object], [object Object], [object Object], [object Object], [object Object]"
+        - paragraph [ref=f3e510]:
+          - strong [ref=f3e511]: "Design:"
+          - text: "[object Object], [object Object], [object Object], [object Object], [object Object]"
+        - paragraph [ref=f3e512]:
+          - strong [ref=f3e513]: "Video:"
+          - text: "[object Object], [object Object], [object Object], [object Object]"
+        - paragraph [ref=f3e514]:
+          - strong [ref=f3e515]: "AI:"
+          - text: "[object Object], [object Object], [object Object], [object Object], [object Object], [object Object]"
+        - paragraph [ref=f3e516]:
+          - strong [ref=f3e517]: "Tools:"
+          - text: "[object Object], [object Object], [object Object], [object Object]"
+        - heading "Education" [level=4] [ref=f3e518]
+        - list [ref=f3e519]:
+          - listitem [ref=f3e520]:
+            - generic [ref=f3e521]:
+              - strong [ref=f3e522]: B.E. Computer Science and Engineering
+              - text: ", Maharaja Institute of Technology, Mysore, CGPA 7.78 / 10"
+            - generic [ref=f3e523]: 2023 to 2027
+      - generic [ref=f3e524]:
+        - heading "Take it with you" [level=2] [ref=f3e525]: Take itwith you
+        - paragraph [ref=f3e526]: Experience, client work, builds, skills and education on one A4 page, ready to forward to your team.
+        - list [ref=f3e527]:
+          - listitem [ref=f3e528]: Experience
+          - listitem [ref=f3e529]: Selected client work
+          - listitem [ref=f3e530]: Builds and hackathons
+          - listitem [ref=f3e531]: Design, video, AI and web skills
+          - listitem [ref=f3e532]: Education
+          - listitem [ref=f3e533]: Certifications
+        - generic [ref=f3e534]:
+          - link "Download Résumé (PDF)" [ref=f3e535] [cursor=pointer]:
+            - /url: /resume/Shreyas-M-Resume.pdf
+          - link "Open in a new tab" [ref=f3e536] [cursor=pointer]:
+            - /url: /resume/Shreyas-M-Resume.pdf
+    - generic [ref=f3e537]:
+      - generic [ref=f3e538]:
+        - heading "A little more about me" [level=2] [ref=f3e539]
+        - paragraph [ref=f3e540]: Pick things up and move them around.
+      - generic [ref=f3e541]:
+        - generic [ref=f3e542]:
+          - generic [ref=f3e543]: I speak five languages
+          - generic [ref=f3e544]: Hello
+          - generic [ref=f3e545]: English · Kannada · Hindi · Telugu · Tamil
+        - generic [ref=f3e546]:
+          - generic [ref=f3e547]: Based in
+          - generic [ref=f3e548]: BLR
+          - generic [ref=f3e549]: Bengaluru, India
+          - generic [ref=f3e550]: Studying in Mysore
+        - generic [ref=f3e551]:
+          - generic [ref=f3e552]: Birthday
+          - generic [ref=f3e553]: 7 May
+          - generic [ref=f3e554]: "2005"
+        - figure "Filmmaking and cinematography" [ref=f3e555]
+        - figure "Cricket" [ref=f3e557]
+        - figure "Fitness and physique training" [ref=f3e559]
+        - figure "Brand and visual design" [ref=f3e561]
+    - generic [ref=f3e563]:
+      - heading "Got a brief? Send it over." [level=2] [ref=f3e564]: Got a brief?Send it over.
+      - article "Contact details" [ref=f3e566]:
+        - generic [ref=f3e567]:
+          - generic [ref=f3e568]:
+            - generic [ref=f3e569]: Boarding pass
+            - generic [ref=f3e570]: Flight SM 2026
+          - generic [ref=f3e571]:
+            - generic [ref=f3e572]:
+              - strong [ref=f3e573]: BLR
+              - text: Bengaluru, India
+            - generic [ref=f3e576]:
+              - strong [ref=f3e577]: YOU
+              - text: Your next project
+          - generic [ref=f3e578]:
+            - generic [ref=f3e579]:
+              - term [ref=f3e580]: Passenger
+              - definition [ref=f3e581]: Shreyas M
+            - generic [ref=f3e582]:
+              - term [ref=f3e583]: Services
+              - definition [ref=f3e584]: Design, video, web
+            - generic [ref=f3e585]:
+              - term [ref=f3e586]: Status
+              - definition [ref=f3e587]: Boarding now
+            - generic [ref=f3e588]:
+              - term [ref=f3e589]: Email
+              - definition [ref=f3e590]:
+                - link "shreyasalex2426@gmail.com" [ref=f3e591] [cursor=pointer]:
+                  - /url: mailto:shreyasalex2426@gmail.com
+                - button "Copy" [ref=f3e592] [cursor=pointer]
+            - generic [ref=f3e593]:
+              - term [ref=f3e594]: Phone / WhatsApp
+              - definition [ref=f3e595]:
+                - link "+91 78929 04339" [ref=f3e596] [cursor=pointer]:
+                  - /url: https://wa.me/917892904339
+          - list [ref=f3e597]:
+            - listitem [ref=f3e598]:
+              - link "LinkedIn" [ref=f3e599] [cursor=pointer]:
+                - /url: https://linkedin.com/in/shreyas-m
+            - listitem [ref=f3e600]:
+              - link "GitHub" [ref=f3e601] [cursor=pointer]:
+                - /url: https://github.com/Shreyasalex
+            - listitem [ref=f3e602]:
+              - link "Instagram" [ref=f3e603] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f3e604]:
+              - link "Behance" [ref=f3e605] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f3e606]:
+              - link "X (Twitter)" [ref=f3e607] [cursor=pointer]:
+                - /url: "#"
+          - status
+        - generic [ref=f3e609]:
+          - paragraph [ref=f3e610]: Send a message
+          - generic [ref=f3e611]:
+            - generic [ref=f3e612]: Your name
+            - textbox "Your name" [ref=f3e613]
+          - generic [ref=f3e614]:
+            - generic [ref=f3e615]: Email
+            - textbox "Email" [ref=f3e616]
+          - generic [ref=f3e617]:
+            - generic [ref=f3e618]: What do you need?
+            - combobox "What do you need?" [ref=f3e619]:
+              - option "A website" [selected]
+              - option "Creatives"
+              - option "Video editing"
+              - option "AI video"
+              - option "A full-time hire"
+              - option "Something else"
+          - generic [ref=f3e620]:
+            - generic [ref=f3e621]: Message
+            - textbox "Message" [ref=f3e622]
+          - button "Send message" [ref=f3e623] [cursor=pointer]
+          - status [ref=f3e624]
+  - contentinfo [ref=f3e625]:
+    - generic [ref=f3e626]:
+      - paragraph [ref=f3e627]: Have a project or a role in mind?
+      - link "shreyasalex2426@gmail.com" [ref=f3e628] [cursor=pointer]:
+        - /url: mailto:shreyasalex2426@gmail.com
+      - generic [ref=f3e629]:
+        - link "Download Résumé" [ref=f3e630] [cursor=pointer]:
+          - /url: /resume/Shreyas-M-Resume.pdf
+        - link "WhatsApp" [ref=f3e631] [cursor=pointer]:
+          - /url: https://wa.me/917892904339
+      - list [ref=f3e632]:
+        - listitem [ref=f3e633]:
+          - link "LinkedIn" [ref=f3e634] [cursor=pointer]:
+            - /url: https://linkedin.com/in/shreyas-m
+        - listitem [ref=f3e635]:
+          - link "GitHub" [ref=f3e636] [cursor=pointer]:
+            - /url: https://github.com/Shreyasalex
+        - listitem [ref=f3e637]:
+          - link "Instagram" [ref=f3e638] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f3e639]:
+          - link "Behance" [ref=f3e640] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=f3e641]:
+          - link "X (Twitter)" [ref=f3e642] [cursor=pointer]:
+            - /url: "#"
+      - generic "Shreyas M" [ref=f3e643]:
+        - paragraph [aria-hidden] [ref=f3e644]: SHREYAS M
+      - generic [ref=f3e650]:
+        - generic [ref=f3e651]:
+          - navigation "Legal" [ref=f3e652]:
+            - link "Privacy" [ref=f3e653] [cursor=pointer]:
+              - /url: /privacy.html
+            - link "Cookies" [ref=f3e654] [cursor=pointer]:
+              - /url: /cookies.html
+          - generic [ref=f3e655]: © 2026 Shreyas M.
+        - button "Top" [ref=f3e656] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f3e657]: ↑
+          - text: Top

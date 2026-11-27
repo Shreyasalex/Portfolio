@@ -16,9 +16,16 @@ export default function Awards() {
     });
     gsap.from('.podium', { y: 60, autoAlpha: 0, stagger: 0.12, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: '.podiums', start: 'top 85%' } });
     gsap.from('.honour', { y: 50, autoAlpha: 0, stagger: 0.12, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: '.honours', start: 'top 88%' } });
-    gsap.fromTo('.cert', { rotate: 0, x: 0, y: (i) => i * -8 }, {
-      rotate: (i) => [-7, 0, 7][i] ?? 0, x: (i) => [-1, 0, 1][i] * 115, y: (i) => [18, -10, 18][i] ?? 0,
-      ease: 'power2.out', scrollTrigger: { trigger: '.certs', start: 'top 80%', end: 'top 30%', scrub: true },
+    // the certificates fan out on wide screens; on phones they sit as a tidy stack
+    const mm = gsap.matchMedia();
+    mm.add('(min-width: 700px)', () => {
+      gsap.fromTo('.cert', { rotate: 0, x: 0, y: (i) => i * -8 }, {
+        rotate: (i) => [-7, 0, 7][i] ?? 0, x: (i) => [-1, 0, 1][i] * 115, y: (i) => [18, -10, 18][i] ?? 0,
+        ease: 'power2.out', scrollTrigger: { trigger: '.certs', start: 'top 80%', end: 'top 30%', scrub: true },
+      });
+    });
+    mm.add('(max-width: 699px)', () => {
+      gsap.from('.cert', { y: 40, autoAlpha: 0, stagger: 0.12, duration: 0.9, ease: 'expo.out', scrollTrigger: { trigger: '.certs', start: 'top 85%' } });
     });
   }, { scope: ref });
 

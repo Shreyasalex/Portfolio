@@ -1397,3 +1397,72 @@ video.lbox__media { background: #000; }
 .scard__phone img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 .scard__frame:hover .scard__phone { transform: translateY(-8px) rotate(-2deg); }
 .scard__frame:hover > img { filter: brightness(1.03); }
+
+/* =====================================================================
+   RESPONSIVE v2: every pinned scene fits the screen on every device
+   (written last so it overrides the older breakpoint rules)
+   ===================================================================== */
+
+/* -- square logos (Eesha, Toy Time, Rhino) can use more of the pill height -- */
+.pill__logo[src*="eesha"], .pill__logo[src*="toy-time"], .pill__logo[src*="rhino"] { max-height: 96%; }
+
+/* -- hero photo step: stacked on every portrait screen up to 1100 wide -- */
+@media (orientation: portrait) and (min-width: 601px) and (max-width: 1100px) {
+  .hw__me { grid-template-columns: 1fr; grid-template-rows: auto 1fr; align-items: start; justify-items: center; padding-top: clamp(1.5rem, 4vh, 3rem); gap: clamp(1rem, 3vh, 2rem); }
+  .hw__portrait { height: 46vh; width: min(100%, 560px); }
+  .hw__facts { max-width: 40rem; width: 100%; gap: clamp(.8rem, 2vh, 1.4rem); }
+  .hw__fact p { font-size: clamp(1.05rem, 2.3vw, 1.4rem); }
+}
+
+/* -- edit room: side by side on landscape tablets, sized to the height -- */
+@media (orientation: landscape) and (min-width: 700px) and (max-width: 1100px) {
+  .reel { height: 100dvh; min-height: 0; padding: clamp(1rem, 4vh, 2.2rem) var(--pad) clamp(.8rem, 3vh, 1.6rem); }
+  .reel__inner { height: 100%; grid-template-rows: minmax(0, 1fr) auto; gap: clamp(.6rem, 2vh, 1.2rem); }
+  .reel__top { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(1rem, 3vw, 2rem); align-items: center; min-height: 0; }
+  .monitor { width: 100%; max-height: 100%; height: auto; justify-self: end; }
+  .reel__lede { font-size: .9rem; }
+  .reel__cta { display: inline-flex; }
+  .timeline-ui { --lw: 2.2rem; padding: .6rem .7rem .7rem; }
+  .ruler { height: 1.3rem; font-size: .68rem; }
+  .track__lane { height: 24px; }
+  .track--video .track__lane { height: 38px; }
+}
+/* portrait tablets: the stacked edit room must still fit the pinned screen */
+@media (orientation: portrait) and (min-width: 601px) and (max-width: 1100px) {
+  .reel { height: 100dvh; min-height: 0; padding: clamp(2rem, 6vh, 4rem) var(--pad) 2rem; }
+  .reel__inner { height: 100%; grid-template-rows: minmax(0, 1fr) auto; }
+  .reel__top { grid-template-rows: auto minmax(0, 1fr); align-content: start; }
+  .monitor { max-height: 100%; width: 100%; }
+}
+
+/* -- brands: orb with a neat logo grid right under it on phones, foldables and portrait tablets -- */
+@media (max-width: 600px), (orientation: portrait) and (max-width: 1100px) {
+  .brands .borb, .brands .btitle { top: 30%; }
+  .brands .borb { width: min(58vw, 34dvh); margin: calc(min(58vw, 34dvh) / -2) 0 0 calc(min(58vw, 34dvh) / -2); }
+  .brands .btitle { width: min(50vw, 29dvh); }
+  .brands .pills { position: absolute; inset: auto var(--pad) auto var(--pad); top: calc(30% + min(29vw, 17dvh) + clamp(1rem, 4vh, 2.5rem)); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.5rem, 1.6vw, 1rem); max-width: 720px; margin: 0 auto; }
+  .brands .pills .pill { position: relative; left: auto !important; top: auto !important; translate: none; scale: 1; }
+  .brands .pill__in { width: 100%; height: clamp(3.2rem, 7.5vw, 4.6rem); justify-content: center !important; padding: 0 .8rem; }
+  .brands .pill::before { border-radius: 14px; }
+}
+@media (orientation: portrait) and (min-width: 601px) and (max-width: 1100px) {
+  .brands .btitle__text { font-size: 1rem; }
+}
+
+/* -- where I've worked: a 2 x 2 board of hanging cards on tablets and foldables -- */
+@media (min-width: 600px) and (max-width: 899px) {
+  .hangers { flex-wrap: wrap; justify-content: center; overflow: visible; gap: 1.6rem clamp(1.5rem, 5vw, 3rem); padding-bottom: 1rem; scroll-snap-type: none; }
+  .hanger { --w: min(40vw, 330px); }
+  .hanger:nth-child(n) { --len: 46px; }
+  .hanger:nth-child(even) { --len: 92px; }
+}
+@media (orientation: portrait) and (min-width: 900px) and (max-width: 1100px) {
+  .hangers { flex-wrap: wrap; justify-content: center; align-content: flex-start; column-gap: 6vw; row-gap: 1.4rem; }
+  .hanger { --w: min(30vw, 22dvh); }
+  .hanger:nth-child(n) { --len: 24px; }
+  .hanger:nth-child(even) { --len: 70px; }
+}
+@media (max-width: 699px) {
+  .certs { height: auto !important; display: grid; gap: .8rem; padding: 0; }
+  .cert { position: relative !important; inset: auto !important; left: auto !important; top: auto !important; width: 100% !important; max-width: none !important; margin: 0 !important; transform: none !important; translate: none !important; rotate: 0deg !important; }
+}
