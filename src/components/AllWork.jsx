@@ -38,10 +38,11 @@ function CarouselCard({ item, onOpen }) {
 function SiteCard({ site }) {
   return (
     <li className="scard">
-      <div className="scard__frame">
-        <span className="browser-bar" aria-hidden="true"><i /><i /><i /></span>
-        <img src={site.img} alt={`${site.title} website`} loading="lazy" />
-      </div>
+      <a className="scard__frame" href={site.link} target="_blank" rel="noopener" data-cursor="Visit" aria-label={`Visit ${site.title}`}>
+        <span className="browser-bar" aria-hidden="true"><i /><i /><i /><em>{site.link.replace('https://', '')}</em></span>
+        <img src={site.img} alt={`${site.title}: landing page on desktop`} loading="lazy" />
+        {site.mobile && <span className="scard__phone"><img src={site.mobile} alt={`${site.title}: landing page on a phone`} loading="lazy" /></span>}
+      </a>
       <div className="scard__body">
         <h4>{site.title}</h4>
         <p>{site.brief}</p>

@@ -46,7 +46,7 @@ function Hanger({ job, i }) {
       <article className="idcard">
         <span className="idcard__slot" aria-hidden="true" />
         <span className="idcard__photo"><img src={PROFILE.photo} alt="" loading="lazy" draggable="false" /></span>
-        <span className="idcard__badge">{job.mono}</span>
+        <span className={`idcard__badge ${job.logo ? 'idcard__badge--logo' : ''}`}>{job.logo ? <img src={job.logo} alt={`${job.org} logo`} draggable="false" /> : job.mono}</span>
         <span className="idcard__org">{job.org}</span>
         <strong className="idcard__name">Shreyas M</strong>
         <span className="idcard__role">{job.role}</span>

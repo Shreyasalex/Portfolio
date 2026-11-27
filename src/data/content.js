@@ -43,7 +43,7 @@ export const ARCHIVES = [
 
 // The four options under "What do you need?". Each card uses its own format.
 export const OFFERS = [
-  { id: 'websites', label: 'Websites', note: 'Design and full-stack build', format: 'browser', img: pic('sm-offer-web', 1200, 760) },
+  { id: 'websites', label: 'Websites', note: 'Design and full-stack build', format: 'browser', img: '/work/sites/eesha-desktop.webp' },
   { id: 'creatives', label: 'Creatives', note: 'Social posts, banners, logos', format: 'portrait', img: MEDIA.statics[0].src },
   { id: 'video', label: 'Reels', note: 'Short-form edits that hold attention', format: 'story', img: MEDIA.edits.find((e) => e.h > e.w).poster },
   { id: 'video', label: 'AI Videos', note: 'Generated, directed and cut', format: 'wide', img: MEDIA.ai[0].poster, key: 'ai' },
@@ -52,11 +52,11 @@ export const OFFERS = [
 // Work experience, shown as ID cards that drop in on lanyards.
 // `tone` picks the card colour: 'accent' | 'ink' | 'paper'.
 export const EXPERIENCE = [
-  { org: 'OPSLAVVY', role: 'Graphic Designer', years: '2026 to now', tone: 'accent', mono: 'OP',
+  { org: 'OPSLAVVY', role: 'Graphic Designer', years: '2026 to now', tone: 'accent', mono: 'OP', logo: '/companies/opslavvy.png',
     text: 'Social handles, festive campaigns, reels and store banners for multiple B2C brands.' },
-  { org: 'Hnaya Skills', role: 'Content Creator Expert', years: 'Feb to Jun 2026', tone: 'paper', mono: 'HS',
+  { org: 'Hnaya Skills', role: 'Content Creator Expert', years: 'Feb to Jun 2026', tone: 'paper', mono: 'HS', logo: '/companies/hnaya-skills.png',
     text: 'Educational and marketing content, visual assets and campaigns for digital platforms.' },
-  { org: 'Stack Forge, MIT Mysore', role: 'Lead Editor in Chief and Technical Head', years: '2024 to 2026', tone: 'hot', mono: 'SF',
+  { org: 'Stack Forge, MIT Mysore', role: 'Lead Editor in Chief and Technical Head', years: '2024 to 2026', tone: 'hot', mono: 'SF', logo: '/companies/stack-forge.png',
     text: 'Led creative and technical work for the coding club: websites, branding and flagship events.' },
   { org: 'Independent', role: 'Freelance designer and developer', years: 'Now', tone: 'accent', mono: 'SM',
     text: 'Creatives, banners, logos and Shopify work for ten brands across fashion, D2C and collectibles.' },
@@ -75,33 +75,15 @@ export const WORK = [
     items: [
       {
         slug: 'eesha-art-studio', title: 'Eesha Art Studio', format: 'browser', year: 2025, link: 'https://eeshaartstudio.com',
-        img: pic('sm-web-eesha', 1600, 1000), alt: pic('sm-web-eesha-2', 1600, 1000),
+        img: '/work/sites/eesha-desktop.webp', mobile: '/work/sites/eesha-mobile.webp',
         brief: 'An art-teaching studio needed one site for its courses, workshops and gallery that works on every device.',
         role: 'Full-stack website: design and development', tools: ['HTML', 'CSS', 'JavaScript'],
-        result: 'Live at eeshaartstudio.com, with courses, workshops and the gallery in one responsive site.',
-        gallery: [pic('sm-web-eesha-g1', 1600, 1000), pic('sm-web-eesha-g2', 1600, 1000)],
       },
       {
         slug: 'innovotsava-2026', title: 'Innovotsava 2026', format: 'browser', year: 2026, link: 'https://innovatsava2026.vercel.app',
-        img: pic('sm-web-innovotsava', 1600, 1000), alt: pic('sm-web-innovotsava-2', 1600, 1000),
-        brief: 'The official website for a large-scale technical fest: promotion, schedule and registrations.',
+        img: '/work/sites/innovotsava-desktop.webp', mobile: '/work/sites/innovotsava-mobile.webp',
+        brief: 'The official website for a national-level technology festival: promotion, schedule and registrations.',
         role: 'Design and development lead', tools: ['React.js', 'JavaScript', 'HTML', 'CSS'],
-        result: 'An immersive, animated, responsive site, built with the organising team.',
-        gallery: [pic('sm-web-innovotsava-g1', 1600, 1000)],
-      },
-      {
-        slug: 'red-flame-shopify', title: 'Red Flame', format: 'browser', year: 2026,
-        img: pic('sm-web-redflame', 1600, 1000), alt: pic('sm-web-redflame-2', 1600, 1000),
-        brief: 'A menswear brand on Shopify wanted its store to match a minimal, bold-typography design language.',
-        role: 'Shopify theme design and build', tools: ['Figma', 'Shopify Liquid', 'JavaScript'],
-        result: 'PLACEHOLDER: add the outcome.', gallery: [pic('sm-web-redflame-g1', 1600, 1000)],
-      },
-      {
-        slug: 'venzo', title: 'VENZO', format: 'browser', year: 2025,
-        img: pic('sm-web-venzo', 1600, 1000), alt: pic('sm-web-venzo-2', 1600, 1000),
-        brief: 'Smart India Hackathon problem SIH25073: one platform that lets many campuses book resources and order from canteens.',
-        role: 'Web app design and front end', tools: ['Figma', 'React'],
-        result: 'PLACEHOLDER: add the outcome.', gallery: [pic('sm-web-venzo-g1', 1600, 1000)],
       },
     ],
   },
@@ -187,15 +169,18 @@ export const BRANDS = [
 ];
 
 // Skills, grouped as on the résumé. Video tools added from the work shown here.
+// Skills, grouped as on the résumé. `icon`: a file in /public/skills (official
+// logos), or a built-in glyph name (ui, ux, wire, responsive, agent, prompt, gen).
+const sk = (name, icon) => ({ name, icon });
 export const SKILLS = [
-  { group: 'Frontend', items: ['HTML5', 'CSS3', 'JavaScript', 'React.js'] },
-  { group: 'Backend', items: ['Node.js', 'Python'] },
-  { group: 'Database', items: ['MySQL', 'MongoDB'] },
-  { group: 'UI / UX', items: ['UI design', 'UX design', 'Wireframing', 'Responsive design', 'Figma'] },
-  { group: 'Design', items: ['Photoshop', 'Illustrator', 'InDesign', 'Canva', 'Figma'] },
-  { group: 'Video', items: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'AI image and video generation'] },
-  { group: 'AI', items: ['AI coding agents', 'Prompt engineering', 'Google Flow', 'ElevenLabs', 'Claude', 'ChatGPT'] },
-  { group: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Antigravity'] },
+  { group: 'Frontend', tone: '#e34f26', items: [sk('HTML5', 'html5'), sk('CSS3', 'css3'), sk('JavaScript', 'javascript'), sk('React.js', 'react')] },
+  { group: 'Backend', tone: '#3c873a', items: [sk('Node.js', 'nodejs'), sk('Python', 'python')] },
+  { group: 'Database', tone: '#00758f', items: [sk('MySQL', 'mysql'), sk('MongoDB', 'mongodb')] },
+  { group: 'UI / UX', tone: '#a259ff', items: [sk('UI design', ':ui'), sk('UX design', ':ux'), sk('Wireframing', ':wire'), sk('Responsive design', ':responsive'), sk('Figma', 'figma')] },
+  { group: 'Design', tone: '#31a8ff', items: [sk('Photoshop', 'photoshop'), sk('Illustrator', 'illustrator'), sk('InDesign', 'indesign'), sk('Canva', 'canva'), sk('Figma', 'figma')] },
+  { group: 'Video', tone: '#9999ff', items: [sk('Premiere Pro', 'premierepro'), sk('After Effects', 'aftereffects'), sk('DaVinci Resolve', 'davinci'), sk('AI image and video generation', ':gen')] },
+  { group: 'AI', tone: '#d97757', items: [sk('AI coding agents', ':agent'), sk('Prompt engineering', ':prompt'), sk('Google Flow', 'google'), sk('ElevenLabs', 'elevenlabs'), sk('Claude', 'claude'), sk('ChatGPT', 'chatgpt')] },
+  { group: 'Tools', tone: '#f05032', items: [sk('Git', 'git'), sk('GitHub', 'github'), sk('VS Code', 'vscode'), sk('Antigravity', 'antigravity')] },
 ];
 
 export const JOURNEY = [
@@ -210,6 +195,13 @@ export const CERTIFICATIONS = [
   { title: 'Artificial Intelligence Fundamentals', by: 'IBM SkillsBuild', mono: 'IBM' },
   { title: 'Developing Front-End Apps with React', by: 'IBM / Coursera', mono: 'IBM' },
   { title: 'AWS Cloud Essentials', by: 'IBM / Coursera', mono: 'AWS' },
+];
+
+// Honours: certificate images go in /public/awards when ready (set `img`).
+export const HONOURS = [
+  { title: 'One-year completion award', role: 'Successful coordinator', org: 'Stack Forge Coding Club, MIT Mysore', year: '2025', img: null },
+  { title: 'Auto Expo', role: 'Successfully managed the event', org: 'Maharaja Institute of Technology, Mysore', year: '2026', img: null },
+  { title: 'Coordinator term completed', role: 'Successfully completed my term as coordinator', org: 'Stack Forge Coding Club, MIT Mysore', year: '2026', img: null },
 ];
 
 export const ACHIEVEMENTS = [
