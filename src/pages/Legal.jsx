@@ -31,7 +31,7 @@ export function Privacy() {
         <h2>Information collected automatically</h2>
         <p>The site is hosted on Vercel. Like any web host, Vercel processes basic technical data such as your IP address, browser type and the pages requested, so the site can be delivered and protected from abuse. This happens under <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">Vercel's privacy policy</a>.</p>
         <h2>Third-party content</h2>
-        <p>To display the site, your browser loads fonts from Fontshare and some images from external image services. Those providers receive standard request data (such as your IP address) when the files load. Links to LinkedIn, GitHub, Instagram, Behance and Google Drive take you to those services, which have their own policies.</p>
+        <p>To display the site, your browser loads fonts from Fontshare and some images from external image services. Those providers receive standard request data (such as your IP address) when the files load. Links to LinkedIn, GitHub, Instagram and Google Drive take you to those services, which have their own policies.</p>
         <h2>Cookies and storage</h2>
         <p>The site sets no tracking or advertising cookies. It stores one small value on your device to remember your cookie choice. See the <a href="/cookies.html">Cookie Policy</a> for details.</p>
         <h2>Your rights</h2>

@@ -29,8 +29,7 @@ export const PROFILE = {
 export const SOCIALS = [
   { label: 'LinkedIn', handle: 'in/shreyas-m-9619b3382', href: 'https://www.linkedin.com/in/shreyas-m-9619b3382/' },
   { label: 'GitHub', handle: 'Shreyasalex', href: 'https://github.com/Shreyasalex' },
-  // { label: 'Instagram', handle: '', href: '' }, // add when the link is ready
-  { label: 'Behance', handle: 'shreyasm6', href: 'https://www.behance.net/shreyasm6' },
+  { label: 'Instagram', handle: '@alwaysshreyasm', href: 'https://www.instagram.com/alwaysshreyasm/' },
 ];
 
 // Full archives (from the résumé)
